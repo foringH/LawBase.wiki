@@ -1,1 +1,3 @@
-Welcome to the LawBase wiki!
+# Authentication Setup
+# Installation
+# Config File in bin folder
