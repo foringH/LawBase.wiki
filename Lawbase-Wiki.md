@@ -4,9 +4,10 @@
 In mongod.conf file,
 1. Set your log file path under systemLog.
 2. Set your database path in dbPath.
-3. Set the security as "enabled".
+3. Set the security authorization as "enabled".
 
-````systemLog:
+````
+systemLog:
    destination: file
    path: "C:/data/mongod.log"
    logAppend: true
