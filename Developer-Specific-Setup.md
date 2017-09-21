@@ -1,6 +1,6 @@
 ### If a developer wants to use different properties file for the project, this guide is for that.
 
-1. Create a properties file named 'application-farin.properties'.
+1. Create a properties file named 'application-farin.properties' in your project's src/main/resources folder.
 2. Type the properties you want to use while running the project. I needed to setup the following properties:
 ````
 #core
