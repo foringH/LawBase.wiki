@@ -18,7 +18,7 @@ security:
 2. Set your database path in dbPath.
 3. Set the security authorization as "enabled".
 4. Move the mongod.conf file to your mongoDB/bin folder. In my case I had to add it to 'C:\Program Files\MongoDB\Server\3.4\bin' folder.
-5. Open Command Prompt & type the following to run the mongo database with the above configuration.
+5. Open Command Prompt & type the following to run the mongo database with the above configuration from the bin folder.
 ````
 mongod -f mongod.conf
 ````
