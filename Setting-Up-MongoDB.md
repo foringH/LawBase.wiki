@@ -41,7 +41,7 @@ db.createUser(
 spring.data.mongodb.database=lawbase
 spring.data.mongodb.authentication-database=admin
 spring.data.mongodb.username=rootTest
-spring.data.mongodb.password=1234
+spring.data.mongodb.password=test
 ````
 
 # Installation
