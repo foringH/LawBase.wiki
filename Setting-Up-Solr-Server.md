@@ -22,3 +22,11 @@ To stop all the solr running in your PC, run the following command:
 ````
 solr stop -all
 ````
+
+## Solr Core Installation
+1. Create the config for 'act' & 'case'. You can find the updated case & act core in your project's resource folder. In our case it was in 'lawbase/resource' folder.
+2. Copy the act & case folder from there to your solr server's 'server/solr' folder. In our case we copied it to 'D:\LawBase\solr-5.5.4\solr-5.5.4\server\solr' folder.
+3. Restart the solr server.
+4. To check if the core has been installed correctly: Go to the solr admin page in your browser "localhost:[portNo]". Click on 'Core Admin' from the sidebar. You'll see the name of your cores-case & act-in there. 
+
+
