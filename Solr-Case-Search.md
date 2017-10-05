@@ -1,9 +1,22 @@
 # CaseSearchRestController
 The file is in 'com.solr.lawbase.search.cases' package.
 ## Public API
+You can search on the following fields only- 
+* id
+* title
+* author id 
+* firstParty
+* secondParty
+* year
+* courtBookTitle
+* sources
+* keywords
+* subject
+* summary
+* transcript
 ### findByField
 This method finds the cases that matches the word in a particular field of a case.
-It takes 'field' & 'value' as parameter where 'field' indicates the field name you want to search the word in (e.g- title, summary, transcript) & 'value' is the word you want to search.
+It takes 'field' & 'value' as parameter where 'field' indicates the field name you want to search the word in (e.g- title, summary, transcript) & 'value' is the word you want to search. If the parameter 'field' contains the value 'all', it searches in all the fields.
 It returns a json object which contains the matching case list.
 ### findByAnyField
 This method finds the cases that matches the word in any field of a case.
