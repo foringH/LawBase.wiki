@@ -6,6 +6,9 @@ This method finds the cases that matches the word in a particular field of a cas
 It takes 'field' & 'value' as parameter where 'field' indicates the field name you want to search the word in (e.g- title, summary, transcript) & 'value' is the word you want to search.
 It returns a json object which contains the matching case list.
 ### findByAnyField
+This method finds the cases that matches the word in any field of a case.
+It takes only 'value' as a parameter where 'value' is the word you want to search.
+It returns a json object which contains the matching case list.
 ### rebuildIndex
 Call this method to create indexing of case for the solr search again.
 It takes no argument & returns a string "indexing".
