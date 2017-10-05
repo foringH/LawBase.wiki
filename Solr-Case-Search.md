@@ -1,7 +1,7 @@
 # CaseSearchRestController
 The file is in 'com.solr.lawbase.search.cases' package.
 ## Public API
-You can search on the following fields only- 
+In case core-similar to collection in mongo database-you can search on the following fields only:
 * id
 * title
 * author id 
