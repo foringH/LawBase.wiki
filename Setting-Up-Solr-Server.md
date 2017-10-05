@@ -29,4 +29,5 @@ solr stop -all
 3. Restart the solr server.
 4. To check if the core has been installed correctly: Go to the solr admin page in your browser "localhost:[portNo]". Click on 'Core Admin' from the sidebar. You'll see the name of your cores-case & act-in there. 
 
-
+## Changing Core
+Each time core is changed you need to restart the solr server & rebuild the index. Please check the file 'Solr Case Search' to find out how to rebuild the index.
