@@ -12,7 +12,7 @@ Steps:
 10. Check if the jar is executable or not. ./application.jar
 11. Help can be found here - https://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
 12. $ sudo ln -s /usr/src/build/libs/application.jar /etc/init.d/application
-13 A service will be created on /etc/init.d naming application.
+13. A service will be created on /etc/init.d naming application.
 14. service application stop
 15. systemctl daemon-reload
 16. service application start
