@@ -1,0 +1,1 @@
+https://www.mkyong.com/java/find-out-your-java-heap-memory-size/
