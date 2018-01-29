@@ -6,10 +6,12 @@ The correct way to think of SWAP memory is to think of it as RAM that exists on 
 With 2GB of RAM it is preferred to provide 2GB of swap disk ram.
 
 **Adding New SWAP Memory:**
+
 https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04
 
 **Increase SWAP Memory:**
 1st make all SWAP off.
 sudo swapoff -a
 Then it's same as adding new SWAP memory.
+
 https://www.digitalocean.com/community/questions/how-to-change-swap-size-on-ubuntu-14-04
