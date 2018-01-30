@@ -10,6 +10,7 @@ Steps:
 ** Java application fill will be run on 80 port. So it must be freed. 
 
 ``lsof -i :80
+* kill all java
 8. /usr/src# ./gradlew clean, /usr/src# ./gradlew jar, /usr/src# ./gradlew build
 *** put application.properties file with your .jar file.
 9. cd to your jar file - /build/libs -  change read/write permission  - chmod a+rx application.jar
