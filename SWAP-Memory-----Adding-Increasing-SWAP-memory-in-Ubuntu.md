@@ -22,6 +22,12 @@ https://sites.google.com/site/tipsandtricksforubuntu/system-tips/swappiness
 
 https://askubuntu.com/questions/103915/how-do-i-configure-swappiness
 
+### Permanent swap memory:
+
+Need to write the settings in file
+`echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab`
 
 
+https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
+swapniess is recommended to set to 10
 # Swap memory is not being used. This will be discussed here.
