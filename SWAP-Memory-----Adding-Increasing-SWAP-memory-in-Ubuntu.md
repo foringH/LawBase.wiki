@@ -22,4 +22,4 @@ https://sites.google.com/site/tipsandtricksforubuntu/system-tips/swappiness
 
 
 
-# Swap memory is not being used. This will discussed here.
+# Swap memory is not being used. This will be discussed here.
