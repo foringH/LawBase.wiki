@@ -7,7 +7,10 @@ Steps:
 5. password: take it from server.txt in you local.
 6. cd to /usr/src
 7. Upload changed files. So it should be src folder and build.gradle
+** Java application fill will be run on 80 port. So it must be freed. 
+``lsof -i :80
 8. /usr/src# ./gradlew clean, /usr/src# ./gradlew jar, /usr/src# ./gradlew build
+*** put application.properties file with your .jar file.
 9. cd to your jar file - /build/libs -  change read/write permission  - chmod a+rx application.jar
 10. Check if the jar is executable or not. ./application.jar
 11. Help can be found here - https://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
