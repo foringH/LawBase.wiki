@@ -29,5 +29,5 @@ Need to write the settings in file
 
 
 https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
-swapniess is recommended to set to 10
+swapiness is recommended to set to 10
 # Swap memory is not being used. This will be discussed here.
