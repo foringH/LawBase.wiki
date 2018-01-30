@@ -19,3 +19,7 @@ https://www.digitalocean.com/community/questions/how-to-change-swap-size-on-ubun
 
 Sometimes swapiness may need to be increased. By default it is 60.
 https://sites.google.com/site/tipsandtricksforubuntu/system-tips/swappiness
+
+
+
+# Swap memory is not being used. This will discussed here.
