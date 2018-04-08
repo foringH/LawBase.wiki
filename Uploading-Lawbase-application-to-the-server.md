@@ -9,7 +9,7 @@ Steps:
 7. Upload changed files. So it should be src folder and build.gradle
 ** Java application fill will be run on 80 port. So it must be freed. 
 
-`**sudo kill $(sudo lsof -t -i:80)**`
+`sudo kill $(sudo lsof -t -i:80)`
 * kill all java
 8. /usr/src# ./gradlew clean, /usr/src# ./gradlew jar, /usr/src# ./gradlew build
 *** put application.properties file with your .jar file.
