@@ -13,10 +13,10 @@ Steps:
 * kill all java
 8. /usr/src# ./gradlew clean, /usr/src# ./gradlew jar, /usr/src# ./gradlew build
 *** put application.properties file with your .jar file.
-9. cd to your jar file - /build/libs -  change read/write permission  - chmod a+rx application.jar
+9. cd to your jar file - /build/libs -  change read/write permission  - `chmod a+rx application.jar`
 10. Check if the jar is executable or not. ./application.jar
 11. Help can be found here - https://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
-12. $ sudo ln -s /usr/src/build/libs/application.jar /etc/init.d/application
+12. $ `sudo ln -s /usr/src/build/libs/application.jar /etc/init.d/application`
 13. A service will be created on /etc/init.d naming application.
 14. service application stop
 15. systemctl daemon-reload
