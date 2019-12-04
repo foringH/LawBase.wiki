@@ -1,3 +1,4 @@
+# Installation
 Follow the instructions of [this](https://www.youtube.com/watch?v=FwMwO8pXfq0) video.  
 
 # Create user in admin Database
