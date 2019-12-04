@@ -27,7 +27,7 @@ spring.data.mongodb.password=test
 
 Now run the project.
 
-You can ignore rest of the instructions.
+## You can ignore rest of the instructions.
 
 # Config File 
 If there is no config file, you need to create a file named 'mongod.conf' first.
