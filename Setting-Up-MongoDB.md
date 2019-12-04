@@ -1,5 +1,5 @@
 After installing, create a folder and a sub-folder at C:/data/db
-
+Follow [this](https://www.youtube.com/watch?v=FwMwO8pXfq0)
  
 # Config File 
 If there is no config file, you need to create a file named 'mongod.conf' first.
