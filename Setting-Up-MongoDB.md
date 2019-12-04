@@ -1,3 +1,6 @@
+After installing, create a folder and a sub-folder at C:/data/db
+
+ 
 # Config File 
 If there is no config file, you need to create a file named 'mongod.conf' first.
 In mongod.conf file, write the following & save the file.
