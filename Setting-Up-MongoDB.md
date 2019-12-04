@@ -9,7 +9,7 @@ open mongo client.
 ````
 db.createUser(
   {
-    user: "rootTest",
+    user: "root",
     pwd: "test",
     roles: [ { role: "root", db: "admin" } ]
   }
