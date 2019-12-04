@@ -1,6 +1,33 @@
-After installing, create a folder and a sub-folder at C:/data/db  
-Follow [this](https://www.youtube.com/watch?v=FwMwO8pXfq0)
- 
+Follow the instructions of [this](https://www.youtube.com/watch?v=FwMwO8pXfq0) video.  
+
+# Create user in admin Database
+open mongo client. 
+
+`show dbs`
+`use admin`
+````
+db.createUser(
+  {
+    user: "rootTest",
+    pwd: "test",
+    roles: [ { role: "root", db: "admin" } ]
+  }
+)
+````
+
+Make sure that in the application.properties file following lines have been added.
+
+````
+spring.data.mongodb.database=lawbase
+spring.data.mongodb.authentication-database=admin
+spring.data.mongodb.username=rootTest
+spring.data.mongodb.password=test
+````
+
+Now run the project.
+
+You can ignore rest of the instructions.
+
 # Config File 
 If there is no config file, you need to create a file named 'mongod.conf' first.
 In mongod.conf file, write the following & save the file.
