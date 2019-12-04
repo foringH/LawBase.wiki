@@ -1,4 +1,4 @@
-After installing, create a folder and a sub-folder at C:/data/db
+After installing, create a folder and a sub-folder at C:/data/db  
 Follow [this](https://www.youtube.com/watch?v=FwMwO8pXfq0)
  
 # Config File 
